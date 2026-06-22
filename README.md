@@ -547,7 +547,7 @@ Werkzeug
 
 # Author
 
-## Shreeyash Paraj
+## Shravani Patil
 
 Cloud Practitioner Project
 AWS Hosted Virtual Classroom and Learning Platform
