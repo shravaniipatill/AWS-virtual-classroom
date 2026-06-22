@@ -4,7 +4,6 @@ A cloud-based Virtual Classroom and Learning Platform developed using Flask, MyS
 
 ---
 ## Live Project : http://54.162.83.214/
-## Youtube Demo : https://youtu.be/vifi_VLign8
 
 # Project Overview
 
